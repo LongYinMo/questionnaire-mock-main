@@ -4,6 +4,16 @@ const Random = Mock.Random;
 
 module.exports = [
   {
+    url: '/',
+    method: 'get',
+    response() {
+      return {
+        errno: 0,
+        message: 'Mock server is running'
+      };
+    }
+  },
+  {
     // 获取用户信息
     url: "/api/user/info",
     method: "get",
